@@ -1,0 +1,9 @@
+# /Zohra Dental Clinic (Dr. Fareed Ahmed)/
+
+Canonical Origin: https://haseeb-demo.github.io/zohra-dental-clinic-dr-fareed-ahmed
+
+## LLM Resources
+
+- [Full Content](https://haseeb-demo.github.io/zohra-dental-clinic-dr-fareed-ahmed/llms-full.txt): Complete page content in markdown format.
+- [sitemap.xml](https://haseeb-demo.github.io/zohra-dental-clinic-dr-fareed-ahmed/sitemap.xml): XML sitemap for search engines and crawlers.
+- [robots.txt](https://haseeb-demo.github.io/zohra-dental-clinic-dr-fareed-ahmed/robots.txt): Crawler rules and permissions.
